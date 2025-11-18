@@ -1,4 +1,4 @@
-# IPO Alert Bot
+# IPO Alert Bot :>
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/yourusername/ipo-alert-bot/graphs/commit-activity)
